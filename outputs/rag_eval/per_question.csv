@@ -1,0 +1,201 @@
+question,type,mode,gold,top1,rank,hit@1,hit@3,hit@5,rr
+Will S002_P0018 sell next week?,series,bm25,series:S002_P0018,series:S002_P0018,1.0,True,True,True,1.0
+Will S002_P0018 sell next week?,series,dense,series:S002_P0018,series:S002_P0018,1.0,True,True,True,1.0
+Will S002_P0018 sell next week?,series,hybrid,series:S002_P0018,series:S002_P0018,1.0,True,True,True,1.0
+Will S002_P0018 sell next week?,series,hybrid+entity,series:S002_P0018,series:S002_P0018,1.0,True,True,True,1.0
+How is product P0007 doing in store S002?,series,bm25,series:S002_P0007,series:S002_P0007,1.0,True,True,True,1.0
+How is product P0007 doing in store S002?,series,dense,series:S002_P0007,series:S002_P0007,1.0,True,True,True,1.0
+How is product P0007 doing in store S002?,series,hybrid,series:S002_P0007,series:S002_P0007,1.0,True,True,True,1.0
+How is product P0007 doing in store S002?,series,hybrid+entity,series:S002_P0007,series:S002_P0007,1.0,True,True,True,1.0
+Should I buy more P0019 for S004?,series,bm25,series:S004_P0019,series:S004_P0019,1.0,True,True,True,1.0
+Should I buy more P0019 for S004?,series,dense,series:S004_P0019,series:S004_P0019,1.0,True,True,True,1.0
+Should I buy more P0019 for S004?,series,hybrid,series:S004_P0019,series:S004_P0019,1.0,True,True,True,1.0
+Should I buy more P0019 for S004?,series,hybrid+entity,series:S004_P0019,series:S004_P0019,1.0,True,True,True,1.0
+store 5 product 12 outlook,series,bm25,series:S005_P0012,recommendation:6,,False,False,False,0.0
+store 5 product 12 outlook,series,dense,series:S005_P0012,series:S005_P0012,1.0,True,True,True,1.0
+store 5 product 12 outlook,series,hybrid,series:S005_P0012,recommendation:6,,False,False,False,0.0
+store 5 product 12 outlook,series,hybrid+entity,series:S005_P0012,series:S005_P0012,1.0,True,True,True,1.0
+Will S003_P0010 sell next week?,series,bm25,series:S003_P0010,series:S003_P0010,1.0,True,True,True,1.0
+Will S003_P0010 sell next week?,series,dense,series:S003_P0010,series:S003_P0010,1.0,True,True,True,1.0
+Will S003_P0010 sell next week?,series,hybrid,series:S003_P0010,series:S003_P0010,1.0,True,True,True,1.0
+Will S003_P0010 sell next week?,series,hybrid+entity,series:S003_P0010,series:S003_P0010,1.0,True,True,True,1.0
+How is product P0016 doing in store S001?,series,bm25,series:S001_P0016,series:S001_P0016,1.0,True,True,True,1.0
+How is product P0016 doing in store S001?,series,dense,series:S001_P0016,series:S001_P0016,1.0,True,True,True,1.0
+How is product P0016 doing in store S001?,series,hybrid,series:S001_P0016,series:S001_P0016,1.0,True,True,True,1.0
+How is product P0016 doing in store S001?,series,hybrid+entity,series:S001_P0016,series:S001_P0016,1.0,True,True,True,1.0
+Should I buy more P0014 for S005?,series,bm25,series:S005_P0014,series:S005_P0014,1.0,True,True,True,1.0
+Should I buy more P0014 for S005?,series,dense,series:S005_P0014,series:S005_P0014,1.0,True,True,True,1.0
+Should I buy more P0014 for S005?,series,hybrid,series:S005_P0014,series:S005_P0014,1.0,True,True,True,1.0
+Should I buy more P0014 for S005?,series,hybrid+entity,series:S005_P0014,series:S005_P0014,1.0,True,True,True,1.0
+store 4 product 12 outlook,series,bm25,series:S004_P0012,recommendation:6,,False,False,False,0.0
+store 4 product 12 outlook,series,dense,series:S004_P0012,series:S004_P0012,1.0,True,True,True,1.0
+store 4 product 12 outlook,series,hybrid,series:S004_P0012,series:S004_P0006,,False,False,False,0.0
+store 4 product 12 outlook,series,hybrid+entity,series:S004_P0012,series:S004_P0012,1.0,True,True,True,1.0
+Will S005_P0007 sell next week?,series,bm25,series:S005_P0007,series:S005_P0007,1.0,True,True,True,1.0
+Will S005_P0007 sell next week?,series,dense,series:S005_P0007,series:S005_P0007,1.0,True,True,True,1.0
+Will S005_P0007 sell next week?,series,hybrid,series:S005_P0007,series:S005_P0007,1.0,True,True,True,1.0
+Will S005_P0007 sell next week?,series,hybrid+entity,series:S005_P0007,series:S005_P0007,1.0,True,True,True,1.0
+How is product P0003 doing in store S002?,series,bm25,series:S002_P0003,series:S002_P0003,1.0,True,True,True,1.0
+How is product P0003 doing in store S002?,series,dense,series:S002_P0003,series:S003_P0002,2.0,False,True,True,0.5
+How is product P0003 doing in store S002?,series,hybrid,series:S002_P0003,series:S002_P0003,1.0,True,True,True,1.0
+How is product P0003 doing in store S002?,series,hybrid+entity,series:S002_P0003,series:S002_P0003,1.0,True,True,True,1.0
+Should I buy more P0014 for S001?,series,bm25,series:S001_P0014,series:S001_P0014,1.0,True,True,True,1.0
+Should I buy more P0014 for S001?,series,dense,series:S001_P0014,series:S001_P0014,1.0,True,True,True,1.0
+Should I buy more P0014 for S001?,series,hybrid,series:S001_P0014,series:S001_P0014,1.0,True,True,True,1.0
+Should I buy more P0014 for S001?,series,hybrid+entity,series:S001_P0014,series:S001_P0014,1.0,True,True,True,1.0
+store 3 product 1 outlook,series,bm25,series:S003_P0001,recommendation:6,,False,False,False,0.0
+store 3 product 1 outlook,series,dense,series:S003_P0001,data_dictionary:warehouse_tables,2.0,False,True,True,0.5
+store 3 product 1 outlook,series,hybrid,series:S003_P0001,series:S001_P0003,,False,False,False,0.0
+store 3 product 1 outlook,series,hybrid+entity,series:S003_P0001,series:S003_P0001,1.0,True,True,True,1.0
+Summary of S001,store,bm25,store:S001,series:S001_P0008,,False,False,False,0.0
+Summary of S001,store,dense,store:S001,series:S001_P0001,,False,False,False,0.0
+Summary of S001,store,hybrid,store:S001,series:S001_P0001,,False,False,False,0.0
+Summary of S001,store,hybrid+entity,store:S001,store:S001,1.0,True,True,True,1.0
+How is store S002 performing?,store,bm25,store:S002,series:S002_P0008,,False,False,False,0.0
+How is store S002 performing?,store,dense,store:S002,series:S002_P0002,2.0,False,True,True,0.5
+How is store S002 performing?,store,hybrid,store:S002,series:S002_P0008,,False,False,False,0.0
+How is store S002 performing?,store,hybrid+entity,store:S002,store:S002,1.0,True,True,True,1.0
+Summary of S003,store,bm25,store:S003,series:S003_P0007,,False,False,False,0.0
+Summary of S003,store,dense,store:S003,series:S003_P0003,,False,False,False,0.0
+Summary of S003,store,hybrid,store:S003,series:S003_P0003,,False,False,False,0.0
+Summary of S003,store,hybrid+entity,store:S003,store:S003,1.0,True,True,True,1.0
+What is the revenue of store S004?,store,bm25,store:S004,store:S004,1.0,True,True,True,1.0
+What is the revenue of store S004?,store,dense,store:S004,series:S004_P0004,2.0,False,True,True,0.5
+What is the revenue of store S004?,store,hybrid,store:S004,store:S004,1.0,True,True,True,1.0
+What is the revenue of store S004?,store,hybrid+entity,store:S004,store:S004,1.0,True,True,True,1.0
+How is store S005 performing?,store,bm25,store:S005,data_dictionary:identifiers,,False,False,False,0.0
+How is store S005 performing?,store,dense,store:S005,series:S005_P0005,4.0,False,False,True,0.25
+How is store S005 performing?,store,hybrid,store:S005,series:S005_P0009,,False,False,False,0.0
+How is store S005 performing?,store,hybrid+entity,store:S005,store:S005,1.0,True,True,True,1.0
+Tell me about product P0001,product,bm25,product:P0001,series:S001_P0001,,False,False,False,0.0
+Tell me about product P0001,product,dense,product:P0001,product:P0001,1.0,True,True,True,1.0
+Tell me about product P0001,product,hybrid,product:P0001,series:S001_P0001,2.0,False,True,True,0.5
+Tell me about product P0001,product,hybrid+entity,product:P0001,product:P0001,1.0,True,True,True,1.0
+P0003 stock-out rate,product,bm25,product:P0003,series:S001_P0003,,False,False,False,0.0
+P0003 stock-out rate,product,dense,product:P0003,series:S003_P0003,2.0,False,True,True,0.5
+P0003 stock-out rate,product,hybrid,product:P0003,series:S003_P0003,3.0,False,True,True,0.3333333333333333
+P0003 stock-out rate,product,hybrid+entity,product:P0003,product:P0003,1.0,True,True,True,1.0
+Tell me about product P0005,product,bm25,product:P0005,series:S004_P0005,,False,False,False,0.0
+Tell me about product P0005,product,dense,product:P0005,series:S005_P0005,3.0,False,True,True,0.3333333333333333
+Tell me about product P0005,product,hybrid,product:P0005,series:S005_P0005,2.0,False,True,True,0.5
+Tell me about product P0005,product,hybrid+entity,product:P0005,product:P0005,1.0,True,True,True,1.0
+How does P0007 sell across stores?,product,bm25,product:P0007,data_dictionary:warehouse_tables,2.0,False,True,True,0.5
+How does P0007 sell across stores?,product,dense,product:P0007,series:S001_P0007,,False,False,False,0.0
+How does P0007 sell across stores?,product,hybrid,product:P0007,series:S001_P0007,,False,False,False,0.0
+How does P0007 sell across stores?,product,hybrid+entity,product:P0007,product:P0007,1.0,True,True,True,1.0
+P0009 stock-out rate,product,bm25,product:P0009,series:S005_P0009,,False,False,False,0.0
+P0009 stock-out rate,product,dense,product:P0009,series:S004_P0009,3.0,False,True,True,0.3333333333333333
+P0009 stock-out rate,product,hybrid,product:P0009,series:S004_P0009,5.0,False,False,True,0.2
+P0009 stock-out rate,product,hybrid+entity,product:P0009,product:P0009,1.0,True,True,True,1.0
+Tell me about product P0011,product,bm25,product:P0011,series:S002_P0011,,False,False,False,0.0
+Tell me about product P0011,product,dense,product:P0011,series:S001_P0011,2.0,False,True,True,0.5
+Tell me about product P0011,product,hybrid,product:P0011,series:S001_P0011,4.0,False,False,True,0.25
+Tell me about product P0011,product,hybrid+entity,product:P0011,product:P0011,1.0,True,True,True,1.0
+P0013 stock-out rate,product,bm25,product:P0013,series:S003_P0013,,False,False,False,0.0
+P0013 stock-out rate,product,dense,product:P0013,series:S003_P0013,3.0,False,True,True,0.3333333333333333
+P0013 stock-out rate,product,hybrid,product:P0013,series:S003_P0013,5.0,False,False,True,0.2
+P0013 stock-out rate,product,hybrid+entity,product:P0013,product:P0013,1.0,True,True,True,1.0
+Tell me about product P0015,product,bm25,product:P0015,series:S003_P0015,,False,False,False,0.0
+Tell me about product P0015,product,dense,product:P0015,series:S001_P0015,,False,False,False,0.0
+Tell me about product P0015,product,hybrid,product:P0015,series:S001_P0015,,False,False,False,0.0
+Tell me about product P0015,product,hybrid+entity,product:P0015,product:P0015,1.0,True,True,True,1.0
+Tell me about product P0017,product,bm25,product:P0017,series:S003_P0017,,False,False,False,0.0
+Tell me about product P0017,product,dense,product:P0017,series:S001_P0017,,False,False,False,0.0
+Tell me about product P0017,product,hybrid,product:P0017,series:S001_P0017,,False,False,False,0.0
+Tell me about product P0017,product,hybrid+entity,product:P0017,product:P0017,1.0,True,True,True,1.0
+Tell me about product P0019,product,bm25,product:P0019,series:S002_P0019,,False,False,False,0.0
+Tell me about product P0019,product,dense,product:P0019,product:P0019,1.0,True,True,True,1.0
+Tell me about product P0019,product,hybrid,product:P0019,series:S002_P0019,3.0,False,True,True,0.3333333333333333
+Tell me about product P0019,product,hybrid+entity,product:P0019,product:P0019,1.0,True,True,True,1.0
+Groceries category summary,category,bm25,category:Groceries,data_dictionary:context_fields,2.0,False,True,True,0.5
+Groceries category summary,category,dense,category:Groceries,category:Groceries,1.0,True,True,True,1.0
+Groceries category summary,category,hybrid,category:Groceries,category:Groceries,1.0,True,True,True,1.0
+Groceries category summary,category,hybrid+entity,category:Groceries,category:Groceries,1.0,True,True,True,1.0
+Furniture category summary,category,bm25,category:Furniture,data_dictionary:context_fields,2.0,False,True,True,0.5
+Furniture category summary,category,dense,category:Furniture,category:Furniture,1.0,True,True,True,1.0
+Furniture category summary,category,hybrid,category:Furniture,category:Furniture,1.0,True,True,True,1.0
+Furniture category summary,category,hybrid+entity,category:Furniture,category:Furniture,1.0,True,True,True,1.0
+How is the Electronics category doing?,category,bm25,category:Electronics,data_dictionary:context_fields,2.0,False,True,True,0.5
+How is the Electronics category doing?,category,dense,category:Electronics,category:Electronics,1.0,True,True,True,1.0
+How is the Electronics category doing?,category,hybrid,category:Electronics,category:Electronics,1.0,True,True,True,1.0
+How is the Electronics category doing?,category,hybrid+entity,category:Electronics,category:Electronics,1.0,True,True,True,1.0
+How is the Toys category doing?,category,bm25,category:Toys,data_dictionary:context_fields,2.0,False,True,True,0.5
+How is the Toys category doing?,category,dense,category:Toys,category:Toys,1.0,True,True,True,1.0
+How is the Toys category doing?,category,hybrid,category:Toys,category:Toys,1.0,True,True,True,1.0
+How is the Toys category doing?,category,hybrid+entity,category:Toys,category:Toys,1.0,True,True,True,1.0
+How is the Clothing category doing?,category,bm25,category:Clothing,data_dictionary:context_fields,2.0,False,True,True,0.5
+How is the Clothing category doing?,category,dense,category:Clothing,category:Clothing,1.0,True,True,True,1.0
+How is the Clothing category doing?,category,hybrid,category:Clothing,category:Clothing,1.0,True,True,True,1.0
+How is the Clothing category doing?,category,hybrid+entity,category:Clothing,category:Clothing,1.0,True,True,True,1.0
+How should I calculate safety stock?,concept,bm25,playbook:safety_stock|recommendation:2,playbook:safety_stock,1.0,True,True,True,1.0
+How should I calculate safety stock?,concept,dense,playbook:safety_stock|recommendation:2,recommendation:2,1.0,True,True,True,1.0
+How should I calculate safety stock?,concept,hybrid,playbook:safety_stock|recommendation:2,playbook:safety_stock,1.0,True,True,True,1.0
+How should I calculate safety stock?,concept,hybrid+entity,playbook:safety_stock|recommendation:2,playbook:safety_stock,1.0,True,True,True,1.0
+How much buffer stock do we need to hit a 98% fill rate?,concept,bm25,playbook:safety_stock|recommendation:2|report:inventory_value,recommendation:sell_signal,2.0,False,True,True,0.5
+How much buffer stock do we need to hit a 98% fill rate?,concept,dense,playbook:safety_stock|recommendation:2|report:inventory_value,recommendation:1,3.0,False,True,True,0.3333333333333333
+How much buffer stock do we need to hit a 98% fill rate?,concept,hybrid,playbook:safety_stock|recommendation:2|report:inventory_value,recommendation:1,3.0,False,True,True,0.3333333333333333
+How much buffer stock do we need to hit a 98% fill rate?,concept,hybrid+entity,playbook:safety_stock|recommendation:2|report:inventory_value,recommendation:1,3.0,False,True,True,0.3333333333333333
+Can I trust the Demand Forecast column in the dataset?,concept,bm25,data_dictionary:inventory_and_demand_fields|recommendation:4,data_dictionary:inventory_and_demand_fields,1.0,True,True,True,1.0
+Can I trust the Demand Forecast column in the dataset?,concept,dense,data_dictionary:inventory_and_demand_fields|recommendation:4,recommendation:4,1.0,True,True,True,1.0
+Can I trust the Demand Forecast column in the dataset?,concept,hybrid,data_dictionary:inventory_and_demand_fields|recommendation:4,data_dictionary:inventory_and_demand_fields,1.0,True,True,True,1.0
+Can I trust the Demand Forecast column in the dataset?,concept,hybrid+entity,data_dictionary:inventory_and_demand_fields|recommendation:4,data_dictionary:inventory_and_demand_fields,1.0,True,True,True,1.0
+Is the vendor demand forecast leaking the answer?,concept,bm25,data_dictionary:inventory_and_demand_fields|recommendation:4,data_dictionary:inventory_and_demand_fields,1.0,True,True,True,1.0
+Is the vendor demand forecast leaking the answer?,concept,dense,data_dictionary:inventory_and_demand_fields|recommendation:4,model_card:demand_lgbm_v1,2.0,False,True,True,0.5
+Is the vendor demand forecast leaking the answer?,concept,hybrid,data_dictionary:inventory_and_demand_fields|recommendation:4,data_dictionary:inventory_and_demand_fields,1.0,True,True,True,1.0
+Is the vendor demand forecast leaking the answer?,concept,hybrid+entity,data_dictionary:inventory_and_demand_fields|recommendation:4,data_dictionary:inventory_and_demand_fields,1.0,True,True,True,1.0
+Do promotions and discounts actually increase sales?,concept,bm25,playbook:promotions|recommendation:5|report:drivers,playbook:promotions,1.0,True,True,True,1.0
+Do promotions and discounts actually increase sales?,concept,dense,playbook:promotions|recommendation:5|report:drivers,playbook:promotions,1.0,True,True,True,1.0
+Do promotions and discounts actually increase sales?,concept,hybrid,playbook:promotions|recommendation:5|report:drivers,playbook:promotions,1.0,True,True,True,1.0
+Do promotions and discounts actually increase sales?,concept,hybrid+entity,playbook:promotions|recommendation:5|report:drivers,playbook:promotions,1.0,True,True,True,1.0
+Does weather or seasonality affect demand?,concept,bm25,report:drivers,report:drivers,1.0,True,True,True,1.0
+Does weather or seasonality affect demand?,concept,dense,report:drivers,report:drivers,1.0,True,True,True,1.0
+Does weather or seasonality affect demand?,concept,hybrid,report:drivers,report:drivers,1.0,True,True,True,1.0
+Does weather or seasonality affect demand?,concept,hybrid+entity,report:drivers,report:drivers,1.0,True,True,True,1.0
+What does WAPE mean?,concept,bm25,playbook:metrics_glossary,playbook:metrics_glossary,1.0,True,True,True,1.0
+What does WAPE mean?,concept,dense,playbook:metrics_glossary,playbook:metrics_glossary,1.0,True,True,True,1.0
+What does WAPE mean?,concept,hybrid,playbook:metrics_glossary,playbook:metrics_glossary,1.0,True,True,True,1.0
+What does WAPE mean?,concept,hybrid+entity,playbook:metrics_glossary,playbook:metrics_glossary,1.0,True,True,True,1.0
+What is the difference between AUC and fill rate?,concept,bm25,playbook:metrics_glossary,playbook:metrics_glossary,1.0,True,True,True,1.0
+What is the difference between AUC and fill rate?,concept,dense,playbook:metrics_glossary,playbook:metrics_glossary,1.0,True,True,True,1.0
+What is the difference between AUC and fill rate?,concept,hybrid,playbook:metrics_glossary,playbook:metrics_glossary,1.0,True,True,True,1.0
+What is the difference between AUC and fill rate?,concept,hybrid+entity,playbook:metrics_glossary,playbook:metrics_glossary,1.0,True,True,True,1.0
+How accurate is the demand forecasting model?,concept,bm25,model_card:demand_lgbm_v1|recommendation:3|report:demand_accuracy,data_dictionary:inventory_and_demand_fields,3.0,False,True,True,0.3333333333333333
+How accurate is the demand forecasting model?,concept,dense,model_card:demand_lgbm_v1|recommendation:3|report:demand_accuracy,recommendation:4,2.0,False,True,True,0.5
+How accurate is the demand forecasting model?,concept,hybrid,model_card:demand_lgbm_v1|recommendation:3|report:demand_accuracy,recommendation:4,2.0,False,True,True,0.5
+How accurate is the demand forecasting model?,concept,hybrid+entity,model_card:demand_lgbm_v1|recommendation:3|report:demand_accuracy,recommendation:4,2.0,False,True,True,0.5
+Which forecasting model should we use in production?,concept,bm25,model_card:demand_lgbm_v1|recommendation:3|report:demand_accuracy,recommendation:6,,False,False,False,0.0
+Which forecasting model should we use in production?,concept,dense,model_card:demand_lgbm_v1|recommendation:3|report:demand_accuracy,recommendation:4,2.0,False,True,True,0.5
+Which forecasting model should we use in production?,concept,hybrid,model_card:demand_lgbm_v1|recommendation:3|report:demand_accuracy,recommendation:6,3.0,False,True,True,0.3333333333333333
+Which forecasting model should we use in production?,concept,hybrid+entity,model_card:demand_lgbm_v1|recommendation:3|report:demand_accuracy,recommendation:6,3.0,False,True,True,0.3333333333333333
+How does the sell-signal model work and what features does it use?,concept,bm25,model_card:sell_signal_lgbm_v1|report:sell_signal_results,recommendation:6,2.0,False,True,True,0.5
+How does the sell-signal model work and what features does it use?,concept,dense,model_card:sell_signal_lgbm_v1|report:sell_signal_results,model_card:sell_signal_lgbm_v1,1.0,True,True,True,1.0
+How does the sell-signal model work and what features does it use?,concept,hybrid,model_card:sell_signal_lgbm_v1|report:sell_signal_results,model_card:sell_signal_lgbm_v1,1.0,True,True,True,1.0
+How does the sell-signal model work and what features does it use?,concept,hybrid+entity,model_card:sell_signal_lgbm_v1|report:sell_signal_results,model_card:sell_signal_lgbm_v1,1.0,True,True,True,1.0
+How good is the HOT / COLD prediction?,concept,bm25,model_card:sell_signal_lgbm_v1|playbook:sell_signal|report:sell_signal_results,recommendation:sell_signal,,False,False,False,0.0
+How good is the HOT / COLD prediction?,concept,dense,model_card:sell_signal_lgbm_v1|playbook:sell_signal|report:sell_signal_results,report:sell_signal_results,1.0,True,True,True,1.0
+How good is the HOT / COLD prediction?,concept,hybrid,model_card:sell_signal_lgbm_v1|playbook:sell_signal|report:sell_signal_results,recommendation:sell_signal,2.0,False,True,True,0.5
+How good is the HOT / COLD prediction?,concept,hybrid+entity,model_card:sell_signal_lgbm_v1|playbook:sell_signal|report:sell_signal_results,recommendation:sell_signal,2.0,False,True,True,0.5
+What should a buyer do when a product is flagged COLD?,concept,bm25,playbook:sell_signal|recommendation:sell_signal,product:P0020,,False,False,False,0.0
+What should a buyer do when a product is flagged COLD?,concept,dense,playbook:sell_signal|recommendation:sell_signal,recommendation:sell_signal,1.0,True,True,True,1.0
+What should a buyer do when a product is flagged COLD?,concept,hybrid,playbook:sell_signal|recommendation:sell_signal,recommendation:sell_signal,1.0,True,True,True,1.0
+What should a buyer do when a product is flagged COLD?,concept,hybrid+entity,playbook:sell_signal|recommendation:sell_signal,recommendation:sell_signal,1.0,True,True,True,1.0
+How much money does the inventory policy save?,concept,bm25,recommendation:1|report:inventory_value|report:sell_signal_results,report:inventory_value,1.0,True,True,True,1.0
+How much money does the inventory policy save?,concept,dense,recommendation:1|report:inventory_value|report:sell_signal_results,report:inventory_value,1.0,True,True,True,1.0
+How much money does the inventory policy save?,concept,hybrid,recommendation:1|report:inventory_value|report:sell_signal_results,report:inventory_value,1.0,True,True,True,1.0
+How much money does the inventory policy save?,concept,hybrid+entity,recommendation:1|report:inventory_value|report:sell_signal_results,report:inventory_value,1.0,True,True,True,1.0
+What columns are in the dataset?,concept,bm25,data_dictionary:context_fields|data_dictionary:identifiers|data_dictionary:inventory_and_demand_fields|data_dictionary:price_and_promotion_fields,report:overview,2.0,False,True,True,0.5
+What columns are in the dataset?,concept,dense,data_dictionary:context_fields|data_dictionary:identifiers|data_dictionary:inventory_and_demand_fields|data_dictionary:price_and_promotion_fields,data_dictionary:context_fields,1.0,True,True,True,1.0
+What columns are in the dataset?,concept,hybrid,data_dictionary:context_fields|data_dictionary:identifiers|data_dictionary:inventory_and_demand_fields|data_dictionary:price_and_promotion_fields,data_dictionary:context_fields,1.0,True,True,True,1.0
+What columns are in the dataset?,concept,hybrid+entity,data_dictionary:context_fields|data_dictionary:identifiers|data_dictionary:inventory_and_demand_fields|data_dictionary:price_and_promotion_fields,data_dictionary:context_fields,1.0,True,True,True,1.0
+Which tables exist in the warehouse?,concept,bm25,data_dictionary:warehouse_tables,data_dictionary:warehouse_tables,1.0,True,True,True,1.0
+Which tables exist in the warehouse?,concept,dense,data_dictionary:warehouse_tables,data_dictionary:warehouse_tables,1.0,True,True,True,1.0
+Which tables exist in the warehouse?,concept,hybrid,data_dictionary:warehouse_tables,data_dictionary:warehouse_tables,1.0,True,True,True,1.0
+Which tables exist in the warehouse?,concept,hybrid+entity,data_dictionary:warehouse_tables,data_dictionary:warehouse_tables,1.0,True,True,True,1.0
+What is the chain-level outlook for purchasing?,concept,bm25,recommendation:6,recommendation:6,1.0,True,True,True,1.0
+What is the chain-level outlook for purchasing?,concept,dense,recommendation:6,recommendation:6,1.0,True,True,True,1.0
+What is the chain-level outlook for purchasing?,concept,hybrid,recommendation:6,recommendation:6,1.0,True,True,True,1.0
+What is the chain-level outlook for purchasing?,concept,hybrid+entity,recommendation:6,recommendation:6,1.0,True,True,True,1.0
+Give me an overview of the dataset,concept,bm25,report:overview,report:overview,1.0,True,True,True,1.0
+Give me an overview of the dataset,concept,dense,report:overview,report:overview,1.0,True,True,True,1.0
+Give me an overview of the dataset,concept,hybrid,report:overview,report:overview,1.0,True,True,True,1.0
+Give me an overview of the dataset,concept,hybrid+entity,report:overview,report:overview,1.0,True,True,True,1.0

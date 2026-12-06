@@ -1,0 +1,39 @@
+{
+  "n_questions": 50,
+  "n_by_type": {
+    "concept": 18,
+    "series": 12,
+    "product": 10,
+    "store": 5,
+    "category": 5
+  },
+  "retrieval": {
+    "bm25": {
+      "hit@1": 0.42,
+      "hit@3": 0.62,
+      "hit@5": 0.62,
+      "MRR": 0.517
+    },
+    "dense": {
+      "hit@1": 0.62,
+      "hit@3": 0.88,
+      "hit@5": 0.9,
+      "MRR": 0.742
+    },
+    "hybrid": {
+      "hit@1": 0.58,
+      "hit@3": 0.74,
+      "hit@5": 0.8,
+      "MRR": 0.66
+    },
+    "hybrid+entity": {
+      "hit@1": 0.92,
+      "hit@3": 1.0,
+      "hit@5": 1.0,
+      "MRR": 0.953
+    }
+  },
+  "intent_accuracy": 1.0,
+  "n_intent_questions": 16,
+  "intent_errors": []
+}

@@ -1,0 +1,140 @@
+{
+  "model_id": "sell_signal_lgbm_v1",
+  "target": "next 7-day units >= 7 x trailing 28-day mean",
+  "splits": {
+    "train_end": "2023-07-17",
+    "cal_start": "2023-07-24",
+    "cal_end": "2023-09-21",
+    "test_start": "2023-09-28",
+    "end": "2023-12-26"
+  },
+  "rows": {
+    "train": 53500,
+    "calibration": 6000,
+    "test": 9000
+  },
+  "metrics": {
+    "LightGBM (calibrated)": {
+      "roc_auc": 0.6860316437839122,
+      "pr_auc": 0.6688196249932381,
+      "brier": 0.22250312417668264,
+      "log_loss": 0.6338739554115237,
+      "accuracy": 0.6258888888888889,
+      "precision": 0.6363387229377911,
+      "recall": 0.53232462173315,
+      "f1": 0.5797029085008114,
+      "top_decile_precision": 0.7844444444444445,
+      "top_decile_lift": 1.6185236130215497,
+      "base_rate": 0.4846666666666667
+    },
+    "Logistic regression": {
+      "roc_auc": 0.6056548687071437,
+      "pr_auc": 0.587620283842413,
+      "brier": 0.24098089063989084,
+      "log_loss": 0.6747899043745057,
+      "accuracy": 0.5767777777777777,
+      "precision": 0.5739107190590751,
+      "recall": 0.49220541036221915,
+      "f1": 0.5299271874614341,
+      "top_decile_precision": 0.6811111111111111,
+      "top_decile_lift": 1.4053186611646034,
+      "base_rate": 0.4846666666666667
+    },
+    "Momentum rule (-z score)": {
+      "roc_auc": 0.5050536415580164
+    },
+    "Single feature (-roll_mean_28)": {
+      "roc_auc": 0.7065762240795739
+    }
+  },
+  "signal_hit_rates": [
+    {
+      "signal": "HOT",
+      "n": 1862,
+      "hit_rate": 0.7110633727175081
+    },
+    {
+      "signal": "NORMAL",
+      "n": 3999,
+      "hit_rate": 0.5166291572893223
+    },
+    {
+      "signal": "COLD",
+      "n": 3139,
+      "hit_rate": 0.3096527556546671
+    }
+  ],
+  "business": {
+    "m_runrate": 1.14,
+    "m_signal": 1.2,
+    "k_signal": 0.9,
+    "n_decisions": 1300,
+    "weeks": 13,
+    "saving_vs_tuned_%": 11.44004956255471,
+    "saving_vs_naive_%": 22.095838763111498,
+    "saving_vs_tuned_abs": 339135.39279444143
+  },
+  "business_table": [
+    {
+      "index": "Run-rate x 1.00 (naive buy)",
+      "cost": 3369938.0611625,
+      "short_units": 166833.25,
+      "over_units": 163930.75,
+      "fill_rate_%": 86.63056918543663,
+      "cost_vs_tuned_buffer_%": 13.67807448456444
+    },
+    {
+      "index": "Run-rate x 1.14 (tuned buffer)",
+      "cost": 2964457.37354575,
+      "short_units": 101378.68500000004,
+      "over_units": 272771.7749999999,
+      "fill_rate_%": 91.87586817868193,
+      "cost_vs_tuned_buffer_%": 0.0
+    },
+    {
+      "index": "Sell-signal adjusted",
+      "cost": 2625321.9807513086,
+      "short_units": 80899.20978840235,
+      "over_units": 263105.69728656544,
+      "fill_rate_%": 93.51702140778956,
+      "cost_vs_tuned_buffer_%": -11.44004956255471
+    }
+  ],
+  "live_as_of": "2024-01-01",
+  "live_signal_counts": {
+    "NORMAL": 42,
+    "COLD": 32,
+    "HOT": 26
+  },
+  "top_features": {
+    "roll_mean_28": 0.3236,
+    "product_id": 0.1204,
+    "dayofyear": 0.0648,
+    "run_rate": 0.0607,
+    "roll_std_28": 0.0359,
+    "cv_28": 0.0356,
+    "roll_mean_14": 0.03,
+    "roll_std_14": 0.0296,
+    "store_id": 0.027,
+    "momentum_14_28": 0.0251
+  },
+  "figures": {
+    "sell_roc_calibration": "outputs/sell_model/figures/sell_roc_calibration.png",
+    "sell_deciles_signals": "outputs/sell_model/figures/sell_deciles_signals.png",
+    "sell_feature_importance": "outputs/sell_model/figures/sell_feature_importance.png",
+    "sell_business_cost": "outputs/sell_model/figures/sell_business_cost.png"
+  },
+  "config": {
+    "data_path": "data/retail_store_inventory.csv",
+    "db_path": "warehouse/retail.db",
+    "out_dir": "outputs/sell_model",
+    "model_dir": "models",
+    "horizon": 7,
+    "test_days": 90,
+    "cal_days": 60,
+    "hot_threshold": 0.6,
+    "cold_threshold": 0.4,
+    "underage_cost_rate": 0.3,
+    "overage_cost_rate": 0.1
+  }
+}

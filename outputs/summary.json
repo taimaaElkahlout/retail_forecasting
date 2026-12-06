@@ -1,0 +1,153 @@
+{
+  "config": {
+    "data_path": "data/retail_store_inventory.csv",
+    "out_dir": "outputs",
+    "test_days": 90,
+    "val_days": 60,
+    "service_z": 1.65,
+    "target_fill_rate": 98.0,
+    "lead_time_days": 1,
+    "holding_rate_annual": 0.25,
+    "gross_margin": 0.3,
+    "random_state": 42,
+    "horizon_future_days": 30
+  },
+  "data_quality": {
+    "raw_rows": 73100,
+    "raw_columns": 15,
+    "unparseable_dates": 0,
+    "missing_values": {},
+    "duplicate_keys": 0,
+    "negative_values": {},
+    "sales_exceed_inventory": 0,
+    "outliers_flagged": 808,
+    "series_with_multiple_categories": 100,
+    "calendar_completeness": 1.0,
+    "clean_rows": 73100,
+    "date_min": "2022-01-01",
+    "date_max": "2024-01-01",
+    "n_days": 731,
+    "n_stores": 5,
+    "n_products": 20,
+    "n_series": 100
+  },
+  "kpis": {
+    "total_units_sold": 9975582,
+    "total_revenue": 494971374.94850004,
+    "avg_daily_units_chain": 13646.487004103967,
+    "daily_units_cv": 0.07562085141666569,
+    "avg_inventory_per_series_day": 274.46987688098494,
+    "avg_units_sold_per_series_day": 136.46487004103966,
+    "days_of_supply": 2.0112859580523725,
+    "inventory_turnover_annual": 181.47593510444807,
+    "stockout_rate": 0.005047879616963064,
+    "avg_sell_through": 0.4980052241772487,
+    "promo_lift_pct": -0.05966658100206024,
+    "avg_discount_pct": 10.009507523939808,
+    "avg_price_gap_pct": 0.8671745846721725,
+    "inventory_sales_corr": 0.5899945054936709,
+    "provided_forecast_wape": 0.06110052726748175
+  },
+  "figures": {
+    "eda_daily_demand": "outputs/figures/eda_daily_demand.png",
+    "eda_monthly_category": "outputs/figures/eda_monthly_category.png",
+    "eda_seasonality": "outputs/figures/eda_seasonality.png",
+    "eda_distribution": "outputs/figures/eda_distribution.png",
+    "eda_revenue_heatmap": "outputs/figures/eda_revenue_heatmap.png",
+    "eda_drivers": "outputs/figures/eda_drivers.png",
+    "eda_price_discount": "outputs/figures/eda_price_discount.png",
+    "eda_correlation": "outputs/figures/eda_correlation.png",
+    "eda_inventory_health": "outputs/figures/eda_inventory_health.png",
+    "eda_stl": "outputs/figures/eda_stl.png",
+    "model_comparison": "outputs/figures/model_comparison.png",
+    "model_actual_vs_forecast": "outputs/figures/model_actual_vs_forecast.png",
+    "model_example_series": "outputs/figures/model_example_series.png",
+    "model_feature_importance": "outputs/figures/model_feature_importance.png",
+    "model_residuals": "outputs/figures/model_residuals.png",
+    "model_chain_holtwinters": "outputs/figures/model_chain_holtwinters.png",
+    "biz_policy_comparison": "outputs/figures/biz_policy_comparison.png",
+    "biz_tradeoff": "outputs/figures/biz_tradeoff.png"
+  },
+  "periods": {
+    "val_start": "2023-08-05",
+    "test_start": "2023-10-04",
+    "end": "2024-01-01"
+  },
+  "n_features": 32,
+  "features": [
+    "lag_1",
+    "lag_2",
+    "lag_3",
+    "lag_7",
+    "lag_14",
+    "lag_21",
+    "lag_28",
+    "roll_mean_7",
+    "roll_mean_14",
+    "roll_mean_28",
+    "roll_std_7",
+    "roll_std_14",
+    "roll_std_28",
+    "ewm_7",
+    "same_dow_mean_4w",
+    "dow",
+    "month",
+    "dom",
+    "dayofyear",
+    "weekofyear",
+    "is_weekend",
+    "price",
+    "discount",
+    "holiday_promo",
+    "competitor_price",
+    "price_gap_pct",
+    "store_id",
+    "product_id",
+    "category",
+    "region",
+    "weather",
+    "season"
+  ],
+  "business_summary": {
+    "target_fill_rate_%": 98.0,
+    "lgbm_z_at_target": 1.9757423400878906,
+    "lgbm_avg_on_hand_at_target": 349.73413144534936,
+    "status_quo_avg_on_hand": 274.7903333333333,
+    "naive_avg_on_hand_at_target": 401.59490647292904,
+    "inventory_reduction_vs_status_quo_%": -27.273083882869265,
+    "inventory_reduction_vs_naive_%": 12.913703384102938,
+    "inventory_value_release_vs_status_quo": -408736.7854864665,
+    "inventory_value_release_vs_naive": 287439.09396098135,
+    "holding_cost_saving_vs_naive_test_window": 17709.247125228634,
+    "total_cost_saving_vs_naive_%": 3.298873205954822,
+    "lgbm_lost_revenue_at_target": 1248796.1496084977,
+    "test_window_days": 90
+  },
+  "recommendations": [
+    {
+      "title": "Replace fixed stocking levels with forecast-driven replenishment (pilot first)",
+      "detail": "Recorded stock averages 274 units per series-day against 136 units sold (2.0 days of supply). To reach a 98% fill rate, a daily order-up-to policy driven by LightGBM needs 350 units on hand vs 402 with a naive forecast (13% less stock, about $287,439 of working capital), but 27% more stock than the recorded inventory. The recorded inventory is not a fair benchmark either way: it moves with same-day sales (correlation 0.59), so it already embeds knowledge of demand that no real planner has. The safety factor was tuned on the test window, so these figures are an optimistic bound. Validate in a live store pilot."
+    },
+    {
+      "title": "Set safety stock from forecast error, not rules of thumb",
+      "detail": "Size safety stock as z x per-series forecast-error std. With LightGBM, z = 1.98 meets the 98% target. Differentiate z by margin and criticality: higher for top-revenue categories, lower for slow or low-margin lines, and review it monthly as errors change."
+    },
+    {
+      "title": "Treat the model as validated tooling, not a proven forecasting gain",
+      "detail": "LightGBM achieved 64.6% WAPE vs 87.3% for naive, but 65.4% for a 28-day moving average and 64.6% for a constant training-mean forecast. Beating naive is easy because naive carries all of the day-to-day noise; the honest benchmark is a flat level, and the model does not clearly beat it on this synthetic data (strongest signals: product_id, lag_2, lag_7; Groceries shows the highest error). On real retail data re-run the comparison against these baselines before adopting any model, and track WAPE and bias per category."
+    },
+    {
+      "title": "Do not rely on the provided 'Demand Forecast' column",
+      "detail": "It tracks actual sales almost perfectly (WAPE 6.1%), which indicates it was generated from the outcome itself. It is useful only as an upper-bound reference and must not be used as a model feature or planning input."
+    },
+    {
+      "title": "Re-evaluate promotion and discount spend",
+      "detail": "Promotion days change average units by just -0.1% and discount tiers show little volume response in this data, while discounts average 10.0%. Run controlled A/B tests before renewing blanket discounts."
+    },
+    {
+      "title": "Use the chain-level outlook for capacity and purchasing",
+      "detail": "Holt-Winters gives a 90-day multi-step chain forecast at 5.9% WAPE. A flat 28-day mean scores 5.9%, i.e. the same. Chain totals are stable because series noise averages out, so a flat run-rate is a sufficient planning baseline here. Use the 30-day outlook and 95% band for supplier commitments, labour and warehouse planning."
+    }
+  ],
+  "future_outlook_total_units": 409773.64849744824
+}

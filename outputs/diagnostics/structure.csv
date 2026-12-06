@@ -1,0 +1,9 @@
+check,value,reading
+categories per product_id (max 5),5.0,every product carries all 5 categories
+share of rows with a product's most common category,0.20917920656634745,0.20 = pure chance
+share of rows in the most common season per calendar month,0.2574593573988735,0.25 = pure chance; season label ignores the calendar
+mean lag-1 autocorrelation of units_sold,-0.0015596633501312356,0 = independent days
+mean lag-7 autocorrelation of units_sold,0.00024584253757345734,0 = no weekly pattern
+day-of-week mean range (units),2.2130256410256663,tiny vs a mean of ~136
+sd of the 100 series means,4.598681751209873,compare with the next row
+sd expected from sampling noise alone,4.028529762769441,close to the row above = series are the same

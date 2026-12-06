@@ -1,0 +1,7 @@
+,roc_auc
+Single feature: -roll_mean_28 (mean reversion),0.7065762240795739
+Momentum: -z_7_vs_28,0.5050536415580164
+Momentum: -lag1_vs_run_rate,0.5071579662374829
+scikit-learn HistGradientBoosting (numeric features),0.7017487952620727
+"Shuffled labels (sanity check, should be 0.5)",0.5017791546776138
+"SIMULATED pure-noise demand, same -roll_mean_28 rule",0.7057396524818907

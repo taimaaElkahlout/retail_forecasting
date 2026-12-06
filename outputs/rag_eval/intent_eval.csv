@@ -1,0 +1,17 @@
+question,expected,predicted,correct
+Will S003_P0001 sell next week?,series_status,series_status,True
+How is store 2 product 7 doing?,series_status,series_status,True
+Should I order more of P0005 in store S001?,series_status,series_status,True
+Which products will sell best next week?,ranking_hot,ranking_hot,True
+Top 3 hot products in S005,ranking_hot,ranking_hot,True
+What should I stock up on in Electronics?,ranking_hot,ranking_hot,True
+Which Toys products are slowest?,ranking_cold,ranking_cold,True
+List the products that won't sell in store 4,ranking_cold,ranking_cold,True
+Which items are overstocked or weak right now?,ranking_cold,ranking_cold,True
+How is store S002 performing?,entity_status,entity_status,True
+Tell me about product P0012,entity_status,entity_status,True
+Groceries category summary,entity_status,entity_status,True
+Do promotions increase sales?,knowledge,knowledge,True
+What is safety stock?,knowledge,knowledge,True
+How accurate is the forecast?,knowledge,knowledge,True
+Can I trust the Demand Forecast column?,knowledge,knowledge,True
